@@ -1,0 +1,92 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1586 >>
+stream
+BT
+/F2 18 Tf
+50 760 Td
+(NALAVADE CLASSES - SATARA \(SINCE 1990\)) Tj
+/F1 10 Tf
+0 -16 Td
+('Creates Curiosity to Learn' | www.nalavadeclasses.in | +91 7709799996) Tj
+0 -24 Td
+/F2 15 Tf
+(Differential & Integral Calculus - Practice Set) Tj
+0 -18 Td
+/F1 11 Tf
+(20 curated problems with hints for Class 12 & JEE Main) Tj
+0 -16 Td
+(Subject: Mathematics   |   Batch: JEE 2026-27   |   Demo Study Resource) Tj
+0 -14 Td
+(--------------------------------------------------------------------------) Tj
+0 -22 Td
+/F2 12 Tf
+(1. Key Standard Derivatives) Tj
+/F1 10 Tf
+0 -15 Td
+(" d/dx\(x^n\) = n x^\(n-1\)) Tj
+0 -15 Td
+(" d/dx\(sin x\) = cos x   |   d/dx\(cos x\) = -sin x) Tj
+0 -15 Td
+(" d/dx\(e^x\) = e^x   |   d/dx\(ln x\) = 1/x) Tj
+0 -15 Td
+(" d/dx\(tan^-1 x\) = 1 / \(1 + x^2\)) Tj
+0 -22 Td
+/F2 12 Tf
+(2. Standard Integration Results) Tj
+/F1 10 Tf
+0 -15 Td
+(" Integral\(x^n dx\) = x^\(n+1\)/\(n+1\) + C  \(n != -1\)) Tj
+0 -15 Td
+(" Integral\(1/x dx\) = ln|x| + C) Tj
+0 -15 Td
+(" Integral\(e^x [f\(x\) + f'\(x\)] dx\) = e^x f\(x\) + C) Tj
+0 -15 Td
+(" King Property: Int_a^b f\(x\)dx = Int_a^b f\(a + b - x\)dx) Tj
+0 -22 Td
+/F2 12 Tf
+(3. Selected Practice Questions) Tj
+/F1 10 Tf
+0 -15 Td
+(" Q1. Evaluate lim \(x->0\) \(sin 5x\) / \(tan 3x\).) Tj
+0 -15 Td
+(" Q2. Find dy/dx if y = x^\(sin x\).) Tj
+0 -15 Td
+(" Q3. Evaluate Int_0^\(pi/2\) \(sin x\) / \(sin x + cos x\) dx.) Tj
+0 -15 Td
+(" Q4. Find local maxima and minima of f\(x\) = x^3 - 6x^2 + 9x + 15.) Tj
+0 -28 Td
+/F1 9 Tf
+(Note: This is a sample demo PDF generated for the Nalavade Classes Student Portal preview.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001889 00000 n 
+0000001959 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2034
+%%EOF

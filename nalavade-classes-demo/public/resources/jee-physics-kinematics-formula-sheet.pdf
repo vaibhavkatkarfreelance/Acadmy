@@ -1,0 +1,102 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1797 >>
+stream
+BT
+/F2 18 Tf
+50 760 Td
+(NALAVADE CLASSES - SATARA \(SINCE 1990\)) Tj
+/F1 10 Tf
+0 -16 Td
+('Creates Curiosity to Learn' | www.nalavadeclasses.in | +91 7709799996) Tj
+0 -24 Td
+/F2 15 Tf
+(Kinematics & Laws of Motion - Formula Sheet) Tj
+0 -18 Td
+/F1 11 Tf
+(Quick revision sheet for IIT-JEE \(Main & Advanced\) aspirants) Tj
+0 -16 Td
+(Subject: Physics   |   Batch: JEE 2026-27   |   Demo Study Resource) Tj
+0 -14 Td
+(--------------------------------------------------------------------------) Tj
+0 -22 Td
+/F2 12 Tf
+(1. Equations of Uniformly Accelerated Motion) Tj
+/F1 10 Tf
+0 -15 Td
+(" v = u + at) Tj
+0 -15 Td
+(" s = ut + 1/2 a t^2) Tj
+0 -15 Td
+(" v^2 = u^2 + 2as) Tj
+0 -15 Td
+(" s_n = u + \(a/2\)\(2n - 1\)) Tj
+0 -22 Td
+/F2 12 Tf
+(2. Projectile Motion) Tj
+/F1 10 Tf
+0 -15 Td
+(" Time of Flight: T = \(2u sin\(theta\)\) / g) Tj
+0 -15 Td
+(" Maximum Height: H = \(u^2 sin^2\(theta\)\) / \(2g\)) Tj
+0 -15 Td
+(" Horizontal Range: R = \(u^2 sin\(2*theta\)\) / g) Tj
+0 -15 Td
+(" Trajectory: y = x tan\(theta\) - \(g x^2\) / \(2 u^2 cos^2\(theta\)\)) Tj
+0 -22 Td
+/F2 12 Tf
+(3. Newton's Laws & Friction) Tj
+/F1 10 Tf
+0 -15 Td
+(" Second Law: F_net = dp/dt = m * a) Tj
+0 -15 Td
+(" Static Friction: f_s <= mu_s * N) Tj
+0 -15 Td
+(" Kinetic Friction: f_k = mu_k * N) Tj
+0 -15 Td
+(" Centripetal Force: F_c = \(m v^2\) / r) Tj
+0 -22 Td
+/F2 12 Tf
+(4. Practice Problems) Tj
+/F1 10 Tf
+0 -15 Td
+(" Q1. A stone is thrown vertically upward at 20 m/s. Find max height \(g = 10 m/s^2\).) Tj
+0 -15 Td
+(" Q2. A 5 kg block rests on a rough surface \(mu_s = 0.4\). Find min force to move it.) Tj
+0 -15 Td
+(" Q3. Prove range is same for projection angles theta and \(90 - theta\).) Tj
+0 -28 Td
+/F1 9 Tf
+(Note: This is a sample demo PDF generated for the Nalavade Classes Student Portal preview.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002100 00000 n 
+0000002170 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2245
+%%EOF
